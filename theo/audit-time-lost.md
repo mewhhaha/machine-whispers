@@ -1,6 +1,6 @@
 # Audit time lost
 
-Adapted from [Theo's agent prompt thread](https://x.com/theo/status/2136193754206015597).
+Adapted from Theo's [compute audit](https://x.com/theo/status/2136193755938222190) and [tool-call audit](https://x.com/theo/status/2136193757372686745). For original wording, see the [source index](original-sources.md).
 
 ## Prompt
 

@@ -1,6 +1,6 @@
 # Hunt for step-change speedups
 
-Adapted from [Theo's agent prompt thread](https://x.com/theo/status/2136193754206015597).
+Adapted from [Theo's 10× win hunt](https://x.com/theo/status/2136193758953976207). For original wording, see the [source index](original-sources.md).
 
 ## Prompt
 

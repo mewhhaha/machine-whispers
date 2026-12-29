@@ -1,6 +1,6 @@
 # Convert agent failures into evals
 
-Adapted from [Theo's agent prompt thread](https://x.com/theo/status/2136193754206015597).
+Adapted from [Theo's agent evaluation prompt](https://x.com/theo/status/2136193760891724100). For original wording, see the [source index](original-sources.md).
 
 ## Prompt
 
