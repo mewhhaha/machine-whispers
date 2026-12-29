@@ -19,5 +19,12 @@ These are adaptations of [Theo's long-running agent prompt thread](https://x.com
 ## Game
 
 - [Juice](game/juice.md)
+- [Ben Davis-inspired: Playtest footage as a bug report](game/ben-davis/video-feedback-loop.md)
+- [Ben Davis-inspired: Build an original dungeon](game/ben-davis/original-dungeon.md)
+- [Eric Provencher-inspired: Profile the frame](game/eric-provencher/profile-the-frame.md)
+- [Eric Provencher-inspired: Quality-first long run](game/eric-provencher/quality-first-long-run.md)
+- [GameDev Craft-inspired: Demo-readiness audit](game/gamedev-craft/demo-readiness-audit.md)
+
+Creator-inspired prompts are clearly labeled adaptations with links to the original public advice; exact wording is not claimed.
 
 Prefer concrete results over claims. Keep tests and safety checks intact, measure comparable workloads, record limitations, and create focused PRs for review rather than rewriting everything or silently merging.
